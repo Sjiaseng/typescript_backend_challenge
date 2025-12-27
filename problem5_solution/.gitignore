@@ -1,0 +1,100 @@
+# =========================
+# Operating System files
+# =========================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+.nfs*
+
+# =========================
+# Node.js / JavaScript
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+.env
+!.env.example
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Java
+# =========================
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+*.ipr
+*.iws
+out/
+
+# =========================
+# Visual Studio / .NET
+# =========================
+.vs/
+*.user
+*.suo
+*.cache
+*.pdb
+*.mdb
+*.obj
+*.exe
+*.dll
+*.log
+
+# =========================
+# IDEs
+# =========================
+# JetBrains IDEs (IntelliJ, PyCharm, WebStorm)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+.history/
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary / Misc
+# =========================
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+
+# =========================
+# Git files
+# =========================
+*.patch
+*.diff
